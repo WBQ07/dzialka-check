@@ -1,5 +1,5 @@
-import { emptyPlot, PURPOSES, ZONINGS } from './parse'
-import type { PlotInput, Purpose, Tri, Zoning } from './types'
+import { emptyPlot, PURPOSES, ZONINGS } from './parse.js'
+import type { PlotInput, Purpose, Tri, Zoning } from './types.js'
 
 /**
  * Odpowiedź modelu traktujemy jak dane z zewnątrz: każde pole sprawdzamy i przycinamy do sensownego zakresu.
